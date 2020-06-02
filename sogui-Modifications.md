@@ -1,4 +1,4 @@
-This discussion outlines the modifications made to the Github Coin3D sogui submodule.
+This discussion outlines the modifications made to the Github Coin3D _sogui_ submodule.
 
 ## Table of Contents
 * [SoGui Modifications](#sogui-modifications)
